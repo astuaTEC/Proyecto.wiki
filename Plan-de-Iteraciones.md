@@ -1,1 +1,1 @@
-![Iteraciones](https://drive.google.com/open?id=1d0yTKqnR1-YCc_mZHO0LoglCuoZcxiH-)
+![Iteraciones](https://github.com/astuaTEC/Proyecto/blob/master/Captura%20de%20pantalla%20de%202018-09-18%2021-30-10.png?raw=true)
