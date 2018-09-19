@@ -1,5 +1,5 @@
-**Historias de usuario**
-***
+# **Historias de usuario**
+
 
 1. Yo como usuario quiero un juego que me permita formar figuras para divertirme.
 1. Como usuario necesito que por cada figura se de un puntaje según la figura hecha, para tener más posibilidades de ganar puntos.
