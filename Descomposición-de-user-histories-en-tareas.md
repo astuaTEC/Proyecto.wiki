@@ -1,5 +1,5 @@
-**Descomposición de user histories en tareas.**
-***
+# **Descomposición de user histories en tareas.**
+# ***
 
 Yo como usuario quiero un juego que tenga una malla, la cual me permita formar figuras para divertirme.
 * Crear el tablero logicamente
