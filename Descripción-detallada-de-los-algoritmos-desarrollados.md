@@ -26,3 +26,12 @@ El método recibe una figura la cual empieza a comparar con todas las figuras ya
 
 ## Tablero, puntaje:
 El método lo que hace es recorrer todas las figuras pertenecientes al jugador 1 y al jugador 2, respectivamente. Dependiendo la cantidad de puntos(vértices) que tenga cada figura, estos se multiplican por dos y se guardan en una suma temporal iniciada en cero. Al finalizar los 2 recorridos, se le definen los puntos a cada jugador de acuerdo a la suma temporal para cada uno.
+
+***
+## Transformador, convertJavaToJason:
+Este método recibe un objeto de tipo no definodo(puede ser cualquiera), y por medio del ObjectMapper se convierte un Objeto de tipo Java a tipo JSON y devuelve un String.
+
+***
+
+## Transformador, converJsonToJava:
+Este método recibe un String JSON y el tipo de clase a convertir, luego con el ObjectMapper lo transforma a la clase deseada.
